@@ -32,7 +32,7 @@ You can see that in the mainline linux kernel, the quirk is being applied to the
 
 But the HID_QUIRK_INCREMENT_USAGE_ON_DUPLICATE is missing from the Mister FPGA fork of the kernel: [https://github.com/MiSTer-devel/Linux-Kernel_MiSTer/blob/socfpga-4.19-MiSTer/drivers/hid/hid-quirks.c](https://github.com/MiSTer-devel/Linux-Kernel_MiSTer/blob/socfpga-4.19-MiSTer/drivers/hid/hid-quirks.c) 
 
-Until fpga linux fork is patched with a fix, the quirk has to be indicated via a kernel parameter.
+Until fpga linux fork is patched with a fix, the quirk has to be applied via a kernel parameter.
 
 
 
