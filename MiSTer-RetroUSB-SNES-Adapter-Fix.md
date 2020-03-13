@@ -4,5 +4,5 @@ As of 2020-03-13, the [retrousb snes adapter](https://www.retrousb.com/product_i
 
 To fix: modify the `/media/fat/linux/u-boot.txt` file and add to the line: 
 
-usbhid.quirks=0xf000:0x00f1:0x100000
+`usbhid.quirks=0xf000:0x00f1:0x100000`
 
