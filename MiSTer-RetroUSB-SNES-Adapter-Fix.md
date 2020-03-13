@@ -12,13 +12,15 @@ NOTE: If you use an script from Scripts that modifies the u-boot.txt file, you m
 
 An earlier commit to the linux kernel requires a specific quirk to be applied to specific joysticks for them to work
 
->      HID: input: do not increment usages when a duplicate is found
+>     commit 190d7f02ce8ef6774a69d3ec18c288c8a9601a4e
+>     ...
+>
+>     HID: input: do not increment usages when a duplicate is found
 >     
->      ....
+>     ...
 >   
 >     For backward compatibility, a quirk HID_QUIRK_INCREMENT_USAGE_ON_DUPLICATE
 >     is created and can be applied to any device that needs this behavior.
-190d7f02ce8ef6774a69d3ec18c288c8a9601a4e
 -- [https://bugzilla.kernel.org/show_bug.cgi?id=202711](https://bugzilla.kernel.org/show_bug.cgi?id=202711)
 
 You can see that in the mainline linux kernel, the quirk is being applied to the retrousb snes hardware:
