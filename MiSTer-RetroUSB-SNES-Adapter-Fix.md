@@ -27,6 +27,7 @@ You can see that in the mainline linux kernel, the quirk is being applied to the
 
 `{ HID_USB_DEVICE(USB_VENDOR_ID_RETROUSB, USB_DEVICE_ID_RETROUSB_SNES_RETROPAD), HID_QUIRK_INCREMENT_USAGE_ON_DUPLICATE },`
 `{ HID_USB_DEVICE(USB_VENDOR_ID_RETROUSB, USB_DEVICE_ID_RETROUSB_SNES_RETROPORT), HID_QUIRK_INCREMENT_USAGE_ON_DUPLICATE },`
+
 [https://github.com/torvalds/linux/blob/master/drivers/hid/hid-quirks.c#L144](https://github.com/torvalds/linux/blob/master/drivers/hid/hid-quirks.c#L144)
 
 But the HID_QUIRK_INCREMENT_USAGE_ON_DUPLICATE is missing from the Mister FPGA fork of the kernel: [https://github.com/MiSTer-devel/Linux-Kernel_MiSTer/blob/socfpga-4.19-MiSTer/drivers/hid/hid-quirks.c](https://github.com/MiSTer-devel/Linux-Kernel_MiSTer/blob/socfpga-4.19-MiSTer/drivers/hid/hid-quirks.c) 
