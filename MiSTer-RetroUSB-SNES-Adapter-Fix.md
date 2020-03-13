@@ -6,7 +6,7 @@ To fix: modify the `/media/fat/linux/u-boot.txt` file and add to the line:
 
 `usbhid.quirks=0xf000:0x00f1:0x100000`
 
-NOTE: If you use an script from Scripts that modifies the u-boot.txt file, you might lose this change and will need to modify the file again.
+NOTE: If you use a script from Scripts that modifies the u-boot.txt file, you might lose this change and will need to modify the file again.
 
 ### Details
 
