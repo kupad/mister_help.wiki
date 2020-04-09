@@ -4,11 +4,11 @@ As of 2020-04-09 some [retrousb adapters](https://www.retrousb.com/index.php?cPa
 
 The fixes involved adding to the `/media/fat/linux/u-boot.txt` file - make all your changes on the same line. 
 
-So, for example, if you are using 1ms polling, and 2 controller fixes, your file might look like:
+So, for example, if you are using 1ms polling, and 2 controller fixes, your file might look like all on one line:
 
 `v=loglevel=4 usbhid.jspoll=1 usbhid.quirks=0xf000:0x0008:0x100000 usbhid.quirks=0xf000:0x00f1:0x100000`
 
-NOTE: If you use a script from Scripts that modifies the u-boot.txt file, you might lose this change and will need to modify the file again.
+NOTE: If you use a script from Scripts that modifies the u-boot.txt file, like turning on/off 1ms polling you might lose this change and will need to modify the file again.
 
 Specifics below:
 
