@@ -20,9 +20,9 @@ To fix: modify the `/media/fat/linux/u-boot.txt` file and add to the line:
 
 ### Note about u-boot.txt
 
-The fixes all involve adding to the `/media/fat/linux/u-boot.txt` file. Make sure all your changes on the same line.
+The fixes all involve adding to the `/media/fat/linux/u-boot.txt` file. Make sure all your changes are on the same line.
 
-So, for example, if you are using 1ms polling, and 2 controller fixes, your file might look like all on one line:
+So, for example, if you are using 1ms polling, and 2 controller fixes, your file might look like the following, all on one line:
 
 `v=loglevel=4 usbhid.jspoll=1 usbhid.quirks=0xf000:0x0008:0x100000 usbhid.quirks=0xf000:0x00f1:0x100000`
 
