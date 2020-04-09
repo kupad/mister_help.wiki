@@ -1,12 +1,30 @@
-# MiSTer RetroUSB SNES Adapter Fix
+# MiSTer RetroUSB Adapter Fix
 
-As of 2020-03-13, the [retrousb snes adapter](https://www.retrousb.com/product_info.php?cPath=21&products_id=29&osCsid=f61ba00a4ca3529a722b8dcaf6abdf7b) does not work properly without a fix.
+As of 2020-04-09 some [retrousb adapters](https://www.retrousb.com/index.php?cPath=21) will not work without a fix.
+
+The fixes involved adding to the `/media/fat/linux/u-boot.txt` file - make all your changes on the same line. 
+
+So, for example, if you are using 1ms polling, and 2 controller fixes, your file might look like:
+
+`v=loglevel=4 usbhid.jspoll=1 usbhid.quirks=0xf000:0x0008:0x100000 usbhid.quirks=0xf000:0x00f1:0x100000`
+
+NOTE: If you use a script from Scripts that modifies the u-boot.txt file, you might lose this change and will need to modify the file again.
+
+Specifics below:
+
+## SNES Adapter
 
 To fix: modify the `/media/fat/linux/u-boot.txt` file and add to the line: 
 
 `usbhid.quirks=0xf000:0x00f1:0x100000`
 
-NOTE: If you use a script from Scripts that modifies the u-boot.txt file, you might lose this change and will need to modify the file again.
+## Genesis Adapter
+
+Contributed by reddit user [mfncl](https://old.reddit.com/user/mfncl):
+
+To fix: modify the `/media/fat/linux/u-boot.txt` file and add to the line: 
+
+`usbhid.quirks=0xf000:0x0008:0x100000`
 
 ### Details
 
@@ -33,13 +51,3 @@ You can see that in the mainline linux kernel, the quirk is being applied to the
 But the HID_QUIRK_INCREMENT_USAGE_ON_DUPLICATE is missing from the Mister FPGA fork of the kernel: [https://github.com/MiSTer-devel/Linux-Kernel_MiSTer/blob/socfpga-4.19-MiSTer/drivers/hid/hid-quirks.c](https://github.com/MiSTer-devel/Linux-Kernel_MiSTer/blob/socfpga-4.19-MiSTer/drivers/hid/hid-quirks.c) 
 
 Until fpga linux fork is patched with a fix, the quirk has to be applied via a kernel parameter.
-
-
-
-
-
-
-
-
-
-
