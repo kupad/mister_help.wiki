@@ -12,13 +12,13 @@ NOTE: If you use a script from Scripts that modifies the u-boot.txt file, you mi
 
 Specifics below:
 
-## SNES Adapter
+## RetroUSB SNES Adapter Fix
 
 To fix: modify the `/media/fat/linux/u-boot.txt` file and add to the line: 
 
 `usbhid.quirks=0xf000:0x00f1:0x100000`
 
-## Genesis Adapter
+## RetroUSB Genesis Adapter Fix
 
 Contributed by reddit user [mfncl](https://old.reddit.com/user/mfncl):
 
